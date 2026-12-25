@@ -1,52 +1,52 @@
-# Tableaux de bord Power BI
+# Power BI Dashboards
 
-Portfolio de tableaux de bord interactifs réalisés avec Power BI.
+A portfolio of interactive dashboards built with Power BI. The projects cover economic intelligence, country risk, climate, shark attacks, and Himalayan expeditions.
 
-[Read this page in English](README.en.md)
+[Lire cette page en français](README.fr.md)
 
-## Projets
+## Projects
 
-### Projet 1 · Tableau de bord d’intelligence économique mondiale
+### Project 1 · Global Economic Intelligence Dashboard
 
-Version Power BI du [World Economic Dashboard](https://github.com/maxin-dac/world-economic-dashboard). Ce tableau de bord propose une lecture PESTEL de 217 pays à partir de 58 indicateurs de la Banque mondiale, organisée en six vues coordonnées.
+Power BI version of the [World Economic Dashboard](https://github.com/maxin-dac/world-economic-dashboard). It provides a PESTEL view of 217 countries using 58 World Bank indicators, organized into six coordinated views.
 
-[Consulter le dépôt du projet](https://github.com/maxin-dac/world-economic-dashboard) · [Ouvrir le fichier Power BI](https://github.com/maxin-dac/world-economic-dashboard/blob/main/powerbi/GEID.pbix)
+[Visit the project repository](https://github.com/maxin-dac/world-economic-dashboard) · [Open the Power BI file](https://github.com/maxin-dac/world-economic-dashboard/blob/main/powerbi/GEID.pbix)
 
-![Aperçu du tableau de bord d’intelligence économique mondiale](screenshots/Global_Economic_Intelligence_Dashboard.png)
+![Global Economic Intelligence Dashboard preview](screenshots/Global_Economic_Intelligence_Dashboard.png)
 
-### Projet 2 · Country Risk Desk
+### Project 2 · Country Risk Desk
 
-Version Power BI du [Country Risk Desk](https://github.com/maxin-dac/country-risk-desk). Analyse macrofinancière du risque pays portant sur 217 économies et 17 indicateurs, avec les notations souveraines de S&P, Moody’s et Fitch.
+Power BI version of the [Country Risk Desk](https://github.com/maxin-dac/country-risk-desk). This macro-financial analysis of country risk covers 217 economies and 17 indicators, including sovereign ratings from S&P, Moody’s, and Fitch.
 
-[Consulter le dépôt du projet](https://github.com/maxin-dac/country-risk-desk) · [Ouvrir le fichier Power BI](https://github.com/maxin-dac/country-risk-desk/blob/main/powerbi/Country_Risk_Desk.pbix)
+[Visit the project repository](https://github.com/maxin-dac/country-risk-desk) · [Open the Power BI file](https://github.com/maxin-dac/country-risk-desk/blob/main/powerbi/Country_Risk_Desk.pbix)
 
-![Aperçu du Country Risk Desk](screenshots/Country_Risk_Desk.png)
+![Country Risk Desk preview](screenshots/Country_Risk_Desk.png)
 
-### Projet 3 · CO2 Atlas
+### Project 3 · CO2 Atlas
 
-Version Power BI du [CO2 Atlas](https://github.com/maxin-dac/co2-atlas). Le tableau de bord retrace l’évolution des émissions mondiales de CO₂ fossile de 1750 à 2025 et du réchauffement climatique de 1850 à 2025. Il couvre 223 pays et territoires, avec des vues interactives par pays et par année.
+Power BI version of the [CO2 Atlas](https://github.com/maxin-dac/co2-atlas). The dashboard tracks fossil CO₂ emissions worldwide from 1750 to 2025 and global warming from 1850 to 2025. It covers 223 countries and territories, with interactive views by country and year.
 
-[Consulter le dépôt du projet](https://github.com/maxin-dac/co2-atlas) · [Ouvrir le fichier Power BI](https://github.com/maxin-dac/co2-atlas/blob/main/powerbi/co2_dashboard.pbix)
+[Visit the project repository](https://github.com/maxin-dac/co2-atlas) · [Open the Power BI file](https://github.com/maxin-dac/co2-atlas/blob/main/powerbi/co2_dashboard.pbix)
 
-![Aperçu du CO2 Atlas](screenshots/co2_atlas.png)
+![CO2 Atlas preview](screenshots/co2_atlas.png)
 
-### Projet 4 · Attaques de requins
+### Project 4 · Shark Attacks
 
-Rapport Power BI en trois pages consacré à 6 271 attaques de requins recensées entre 1900 et 2025 dans le Global Shark Attack File. Après nettoyage et analyse de texte des données brutes, le rapport explore les tendances annuelles, les pays et zones les plus touchés, les parties du corps concernées, les moments de la journée et les espèces.
+A three-page Power BI report covering 6,271 shark attacks recorded between 1900 and 2025 in the Global Shark Attack File. After cleaning and text analysis of the raw data, the report explores annual trends, the most affected countries and areas, body parts involved, times of day, and species.
 
-[Ouvrir le fichier Power BI](<Attaques requins/Attaques Requins.pbix>)
+[Open the Power BI file](<Attaques requins/Attaques Requins.pbix>)
 
-![Aperçu du rapport sur les attaques de requins](screenshots/Attaques_Requins.png)
+![Shark attacks report preview](screenshots/Attaques_Requins.png)
 
-### Projet 5 · Expéditions himalayennes
+### Project 5 · Himalayan Expeditions
 
-Rapport Power BI en six pages fondé sur la Himalayan Database, les archives d’Elizabeth Hawley. Il rassemble des données sur 11 000 expéditions d’alpinisme dans l’Himalaya népalais, 89 000 membres et 480 sommets, de 1905 à 2024.
+A six-page Power BI report based on the Himalayan Database and Elizabeth Hawley’s archives. It brings together data on 11,000 mountaineering expeditions in the Nepalese Himalaya, 89,000 members, and 480 peaks, from 1905 to 2024.
 
-[Ouvrir le fichier Power BI](HimalayanExpeditions/HimalayanExpeditions.pbix)
+[Open the Power BI file](HimalayanExpeditions/HimalayanExpeditions.pbix)
 
-![Aperçu du rapport sur les expéditions himalayennes](screenshots/Himalayan_Expeditions.png)
+![Himalayan expeditions report preview](screenshots/Himalayan_Expeditions.png)
 
-## Auteur
+## Author
 
 Maxime NDACLEU - Data Analyst & BI
 
