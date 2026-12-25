@@ -1,6 +1,6 @@
 # Power BI Dashboards
 
-A portfolio of interactive dashboards built with Power BI. The projects cover economic intelligence, country risk, climate, shark attacks, and Himalayan expeditions.
+A portfolio of interactive dashboards built with Power BI.
 
 [Lire cette page en français](README.fr.md)
 
