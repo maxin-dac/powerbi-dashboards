@@ -1,6 +1,6 @@
 # Tableaux de bord Power BI
 
-Portfolio de tableaux de bord interactifs réalisés avec Power BI. Les projets couvrent l’intelligence économique, le risque pays, le climat, les attaques de requins et les expéditions himalayennes.
+Portfolio de tableaux de bord interactifs réalisés avec Power BI. Les tableaux de bord sont principalement en français. Les projets couvrent l’intelligence économique, le risque pays, le climat, les attaques de requins et les expéditions himalayennes.
 
 [Read this page in English](README.md)
 

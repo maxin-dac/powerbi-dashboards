@@ -1,6 +1,6 @@
 # Power BI Dashboards
 
-A portfolio of interactive dashboards built with Power BI.
+A portfolio of interactive dashboards built with Power BI. The dashboards are primarily in French.
 
 [Lire cette page en français](README.fr.md)
 
