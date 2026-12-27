@@ -1,6 +1,8 @@
 # Tableaux de bord Power BI
 
-Portfolio de tableaux de bord interactifs réalisés avec Power BI. Les tableaux de bord sont principalement en français. Les projets couvrent l’intelligence économique, le risque pays, le climat, les attaques de requins et les expéditions himalayennes.
+Portfolio de tableaux de bord interactifs réalisés avec Power BI. Les tableaux de bord sont principalement en français.
+
+Dans un souci de transparence, les données brutes utilisées pour les analyses sont disponibles dans le dossier `Data` des projets présents dans ce dépôt. Pour les rapports Power BI qui sont des déclinaisons d’applications Streamlit, les données brutes sont disponibles dans les dépôts des applications, référencés dans les liens de chaque projet.
 
 [Read this page in English](README.md)
 
@@ -45,6 +47,14 @@ Rapport Power BI en six pages fondé sur la Himalayan Database, les archives d�
 [Ouvrir le fichier Power BI](HimalayanExpeditions/HimalayanExpeditions.pbix)
 
 ![Aperçu du rapport sur les expéditions himalayennes](screenshots/Himalayan_Expeditions.png)
+
+### Projet 6 · Missions spatiales
+
+Rapport Power BI en cinq pages consacré à 5 866 lancements spatiaux recensés depuis 1957. Il présente une vue d’ensemble, un taux de réussite de 91,3 %, les pays et opérateurs, les fusées et les sites de lancement, avec des filtres par année et par statut.
+
+[Ouvrir le fichier Power BI](MissionsSpatiales/MissionsSpatiales.pbix)
+
+![Aperçu du rapport sur les missions spatiales](screenshots/Missions_spatiales.png)
 
 ## Auteur
 

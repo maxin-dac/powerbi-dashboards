@@ -2,6 +2,8 @@
 
 A portfolio of interactive dashboards built with Power BI. The dashboards are primarily in French.
 
+For transparency, raw data used in the analyses are available in the `Data` folder of the projects included in this repository. For Power BI reports that are counterparts of Streamlit apps, the raw data are available in the app repositories linked in each project description.
+
 [Lire cette page en français](README.fr.md)
 
 ## Projects
@@ -45,6 +47,14 @@ A six-page Power BI report based on the Himalayan Database and Elizabeth Hawley�
 [Open the Power BI file](HimalayanExpeditions/HimalayanExpeditions.pbix)
 
 ![Himalayan expeditions report preview](screenshots/Himalayan_Expeditions.png)
+
+### Project 6 · Space Missions
+
+A five-page Power BI report covering 5,866 space launches recorded since 1957. It presents an overview, a 91.3% success rate, countries and operators, rockets and launch sites, with filters by year and status.
+
+[Open the Power BI file](MissionsSpatiales/MissionsSpatiales.pbix)
+
+![Space missions report preview](screenshots/Missions_spatiales.png)
 
 ## Author
 
