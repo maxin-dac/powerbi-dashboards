@@ -50,7 +50,7 @@ Rapport Power BI en six pages fondé sur la Himalayan Database, les archives d�
 
 ### Projet 6 · Missions spatiales
 
-Rapport Power BI en cinq pages consacré à 5 866 lancements spatiaux recensés depuis 1957. Il présente une vue d’ensemble, un taux de réussite de 91,3 %, les pays et opérateurs, les fusées et les sites de lancement, avec des filtres par année et par statut.
+Rapport Power BI en cinq pages consacré à l'analyse historique de 5 866 lancements spatiaux recensés depuis 1957 jusqu'au 24/12/2026. Il présente une vue d’ensemble, le taux de réussite global des missions, les pays et opérateurs, les fusées et les sites de lancement, avec des filtres par année et par statut.
 
 [Ouvrir le fichier Power BI](MissionsSpatiales/MissionsSpatiales.pbix)
 
