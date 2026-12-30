@@ -48,7 +48,7 @@ A six-page Power BI report based on the Himalayan Database and Elizabeth Hawley�
 
 ![Himalayan expeditions report preview](screenshots/Himalayan_Expeditions.png)
 
-### Project 6 · Space Missions
+### Project 6 · Orbit Pulse
 
 A five-page Power BI report dedicated to the historical analysis of 5,866 space launches recorded from 1957 through December 24, 2026. It provides an overview, including the overall mission success rate, a breakdown by country and operator, as well as details on rockets and launch sites, with filters available by year and mission status.
 
